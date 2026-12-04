@@ -11,10 +11,11 @@ import os
 import re
 
 ENTRY = (
-    "SOL closes tomorrow at $64.50-$66.00: BTC's $716M ETF outflow and "
-    "zero SOL ETF flow leave no bid after the $69.90 rejection, and "
-    "thin Saturday liquidity drifts it toward the $62.31 flush low. "
-    "A 4h close above $69.90 invalidates the call."
+    "SOL closes tomorrow at $60.50-$61.80: the $62.35 support break "
+    "opens $60, BTC's $50,000 test after a record $4B loss day and "
+    "$716M of ETF outflows remove the bid, and SOL ETFs printed $0 "
+    "for three straight sessions into a thin Sunday book. "
+    "A 4h close above $64.31 invalidates the call."
 )
 MAX_CHARS = 300
 
